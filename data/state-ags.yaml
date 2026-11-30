@@ -1830,6 +1830,160 @@ actions:
   - https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/
   - https://www.doj.state.or.us/oregon-department-of-justice/office-of-the-attorney-general/keeping-kids-safe/
   added: '2026-11-23'
+- id: multistate-character-ai-sale-objection
+  title: 42 AGs object in bankruptcy court to Character.AI's planned auction of its platform and users'
+    private chat data
+  announced: '2026-11-24'
+  kind: letter
+  category: privacy
+  states:
+  - CA
+  - CO
+  - CT
+  - AK
+  - AR
+  - DC
+  - DE
+  - FL
+  - GA
+  - HI
+  - ID
+  - IL
+  - IN
+  - KS
+  - KY
+  - LA
+  - ME
+  - MD
+  - MI
+  - MN
+  - MS
+  - MO
+  - NV
+  - NH
+  - NJ
+  - NY
+  - NC
+  - ND
+  - OH
+  - OK
+  - OR
+  - PA
+  - RI
+  - SC
+  - SD
+  - TN
+  - UT
+  - VA
+  - VT
+  - WA
+  - WI
+  - WV
+  lead: CO
+  developers:
+  - Character Technologies, Inc. (Character.AI)
+  court: U.S. Bankruptcy Court for the District of Delaware
+  docket_number: 26-11603-BLS
+  why: On Nov. 20, 2026, a coalition of states filed an objection asking the bankruptcy court to reject
+    Character.AI's sale of its chatbot platform, trained models and more than 21 million users' chat histories
+    to a stalking-horse bidder. The objection says the sale has no privacy or child-safety protections.
+    This is a new filing, separate from the October notice of interest already on the registry. Colorado's
+    release says Colorado, California and Connecticut are co-leading, so CO is listed as lead. 'Letter'
+    is the closest kind for an objection filed in a bankruptcy case, and that choice is uncertain.
+  sources:
+  - https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns
+  - https://coag.gov/press-releases/weiser-challenges-auction-of-millions-of-private-character-ai-conversations/
+  - https://coag.gov/app/uploads/2026/11/CharacterAI-objection-debtor-sale.pdf
+  - https://oag.ca.gov/system/files/attachments/press-docs/characterai.pdf
+  added: '2026-11-30'
+- id: multistate-character-ai-auction-objection
+  title: Bipartisan AG coalition objects to Character.AI's bankruptcy auction of its platform and 21 million
+    users' private chats
+  announced: '2026-11-24'
+  kind: amicus
+  category: privacy
+  states:
+  - CT
+  - AK
+  - AR
+  - CA
+  - CO
+  - DC
+  - DE
+  - FL
+  - GA
+  - HI
+  - ID
+  - IL
+  - IN
+  - KS
+  - KY
+  - LA
+  - ME
+  - MD
+  - MI
+  - MN
+  - MS
+  - MO
+  - NV
+  - NH
+  - NJ
+  - NY
+  - NC
+  - ND
+  - OH
+  developers:
+  - Character Technologies, Inc. (Character.AI)
+  court: U.S. Bankruptcy Court (Character Technologies, Inc. Chapter 11 case; district not stated in the
+    announcement)
+  why: The AGs filed an objection in Character.AI's Chapter 11 case. They ask the court to reject the
+    December 1 auction terms, the stalking-horse bidder Smirks and Pangs and its break-up fee, and to
+    keep minors' chats and other sensitive AI-chatbot conversation data out of any sale. The chatbot's
+    outputs and training/log data are central to the filing. It is a court filing by objecting parties,
+    not a true amicus brief, so 'amicus' is the closest kind available. The states list stops at Ohio
+    because the release text I could retrieve was cut off there; more states (and possibly some listed
+    here) need checking against the full release.
+  sources:
+  - https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats
+  added: '2026-11-30'
+- id: mt-meta-muse-investigation
+  title: Montana AG leads multistate investigation into Meta's AI assistant Muse over data privacy and
+    issues a CID
+  announced: '2026-11-23'
+  kind: investigation
+  category: privacy
+  states:
+  - MT
+  lead: MT
+  developers:
+  - Meta
+  why: 'The investigation and civil investigative demand target Meta''s AI assistant Muse itself: reports
+    say it builds user profiles, exposes personal data through chat links and gathers data from other
+    apps. The demand also covers minors'' use of Muse and its age verification. The release calls it multistate
+    but names no other participating state, so only Montana is listed.'
+  sources:
+  - https://dojmt.gov/attorney-general-knudsen-leads-consumer-protection-investigation-into-metas-ai-assistant-muse-over-data-privacy/
+  added: '2026-11-30'
+- id: or-xai-grok-suit
+  title: Oregon AG sues xAI/SpaceX over Grok generating nonconsensual sexual images and CSAM while being
+    marketed as safe
+  announced: '2026-11-23'
+  kind: suit
+  category: deepfakes
+  states:
+  - OR
+  lead: OR
+  developers:
+  - xAI
+  - SpaceX
+  court: Multnomah County Circuit Court
+  why: Oregon's AG sued the operators of the Grok AI assistant (xAI, a SpaceX subsidiary), saying they
+    marketed it as safe while it generated nonconsensual intimate images and CSAM. The outputs of an AI
+    system are central to the case. Virginia filed its own similar suit, so this record covers Oregon
+    only.
+  sources:
+  - https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-legal-action-against-grok-for-failing-to-block-child-exploitation/
+  added: '2026-11-30'
 data_centers:
 - id: openai-project-camellia
   name: "OpenAI Project Camellia"
