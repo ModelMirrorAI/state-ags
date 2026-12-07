@@ -1830,6 +1830,149 @@ actions:
   - https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/
   - https://www.doj.state.or.us/oregon-department-of-justice/office-of-the-attorney-general/keeping-kids-safe/
   added: '2026-11-23'
+- id: multistate-character-ai-sale-objection
+  title: 42 AGs object to Character.AI's bankruptcy auction of its platform and users' private chat histories,
+    including minors' data
+  announced: '2026-11-24'
+  kind: letter
+  category: privacy
+  states:
+  - CA
+  - AK
+  - AR
+  - CO
+  - CT
+  - DC
+  - DE
+  - FL
+  - GA
+  - HI
+  - ID
+  - IL
+  - IN
+  - KS
+  - KY
+  - LA
+  - ME
+  - MD
+  - MI
+  - MN
+  - MS
+  - MO
+  - NV
+  - NH
+  - NJ
+  - NY
+  - NC
+  - ND
+  - OH
+  - OK
+  - OR
+  - PA
+  - RI
+  - SC
+  - SD
+  - TN
+  - UT
+  - VA
+  - VT
+  - WA
+  - WI
+  - WV
+  developers:
+  - Character.AI (Character Technologies, Inc.)
+  why: A bipartisan coalition of 42 AGs asks the bankruptcy court to deny Character.AI's proposed sale
+    of its AI chatbot platform, models and the chat logs of 21M+ accounts (2.1M+ minors) without privacy
+    safeguards; the AI developer's outputs and user chat data are central. This is a new filing (objection,
+    Doc 219, filed 11/20/26 in U.S. Bankruptcy Court, D. Del., Case No. 26-11603-BLS per the linked objection),
+    separate from the October notice of interest already on the registry; recorded as 'letter' because
+    no kind fits a bankruptcy objection exactly, and no lead is named.
+  sources:
+  - https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns
+  - https://coag.gov/press-releases/weiser-challenges-auction-of-millions-of-private-character-ai-conversations/
+  - https://coag.gov/app/uploads/2026/11/CharacterAI-objection-debtor-sale.pdf
+  added: '2026-12-07'
+- id: multistate-character-ai-auction-objection
+  title: Connecticut, DC and a bipartisan coalition of states object to Character.AI's bankruptcy auction
+    of users' private chats, including kids' data
+  announced: '2026-11-24'
+  kind: letter
+  category: privacy
+  states:
+  - CT
+  - DC
+  developers:
+  - Character Technologies, Inc. (Character.AI)
+  why: Connecticut and a bipartisan coalition of at least 42 states and DC asked the bankruptcy court
+    to reject Character.AI's proposed December 1 auction of its platform and the chat histories and personal
+    data of more than 21 million accounts (2.1 million registered to minors) without buyer safeguards.
+    The AI developer and its chatbot data are central. This is a court objection, a new filing separate
+    from the October 14 notice of interest. It is recorded as a formal written objection because the release
+    names no specific court or lead, so kind, court and lead need review.
+  sources:
+  - https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats
+  added: '2026-12-07'
+- id: mt-meta-muse-investigation
+  title: Montana AG leads multistate investigation into Meta's AI assistant Muse over data privacy and
+    issues a CID
+  announced: '2026-11-23'
+  kind: investigation
+  category: privacy
+  states:
+  - MT
+  lead: MT
+  developers:
+  - Meta
+  why: Montana's AG announced it is leading a multistate consumer-protection investigation into Meta's
+    AI assistant Muse. The investigation covers reports that Muse builds user profiles and exposes personal
+    data, and the office issued a civil investigative demand about Muse's data use, use by minors and
+    age verification. The release names no other participating states, so only MT is listed.
+  sources:
+  - https://dojmt.gov/attorney-general-knudsen-leads-consumer-protection-investigation-into-metas-ai-assistant-muse-over-data-privacy/
+  - https://dojmt.gov/category/holding-businesses-accountable/
+  added: '2026-12-07'
+- id: nm-xai-grok-suit
+  title: New Mexico AG sues xAI, X Corp., SpaceX and Elon Musk over Grok's creation of child sexual abuse
+    material and nonconsensual explicit images
+  announced: '2026-12-01'
+  kind: suit
+  category: deepfakes
+  states:
+  - NM
+  lead: NM
+  developers:
+  - xAI
+  - X Corp.
+  - SpaceX
+  court: First Judicial District Court, Santa Fe County, New Mexico
+  why: New Mexico's AG filed a civil suit centered on the Grok AI model's outputs, alleging it generated
+    CSAM and nonconsensual explicit images of real people, and that it collected children's data and used
+    it to train the model. The filed complaint names the Santa Fe County First Judicial District Court.
+  sources:
+  - https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/
+  - https://nmdoj.gov/wp-content/uploads/2026-12-01-NM-Grok-Complaint-Filed.pdf
+  added: '2026-12-07'
+- id: or-xai-grok-suit
+  title: Oregon AG sues xAI/SpaceX over Grok generating nonconsensual sexual images and CSAM while being
+    marketed as safe
+  announced: '2026-11-23'
+  kind: suit
+  category: deepfakes
+  states:
+  - OR
+  lead: OR
+  developers:
+  - xAI
+  - SpaceX
+  court: Multnomah County Circuit Court
+  why: Oregon's own release says it filed suit against the operators of the Grok AI assistant (xAI, a
+    SpaceX subsidiary) for failing to stop Grok from generating nonconsensual sexualized images and CSAM
+    while marketing it as safe. Grok's outputs are the core of the case. Virginia filed its own separate
+    suit in Richmond Circuit Court, so that is not part of this Oregon action.
+  sources:
+  - https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-legal-action-against-grok-for-failing-to-block-child-exploitation/
+  - https://www.doj.state.or.us/media-home/news-media-releases/category/media-release/keeping-kids-safe/
+  added: '2026-12-07'
 data_centers:
 - id: openai-project-camellia
   name: "OpenAI Project Camellia"
