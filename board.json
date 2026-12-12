@@ -2411,7 +2411,7 @@
         "TX": "Ken Paxton"
       },
       "id": "tx-character-ai-scope-act-investigation",
-      "in_window": true,
+      "in_window": false,
       "kind": "investigation",
       "large_coalition": false,
       "lead": "TX",
@@ -2431,7 +2431,7 @@
       "why": "Probe of whether Character.AI (and other platforms used by minors) violate Texas children's privacy and safety laws."
     }
   ],
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "coalition": {
     "join_rankings": {
       "AK": [
@@ -33472,7 +33472,7 @@
         "advocacy": 1,
         "amicus": 0,
         "defense": 0,
-        "investigation": 3,
+        "investigation": 2,
         "letter": 2,
         "settlement": 0,
         "suit": 1
