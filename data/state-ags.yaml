@@ -1830,6 +1830,46 @@ actions:
   - https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/
   - https://www.doj.state.or.us/oregon-department-of-justice/office-of-the-attorney-general/keeping-kids-safe/
   added: '2026-11-23'
+- id: ca-ai-bills-package-advocacy
+  title: California AG sponsors a package of AI bills (AB 1, AB 24, AB 11, SB 27) on frontier models,
+    developer liability and AI training data
+  announced: '2026-12-07'
+  kind: advocacy
+  category: regulation
+  states:
+  - CA
+  lead: CA
+  why: The AG is sponsoring legislation to regulate AI. AB 1 would expand the SB 53 frontier-model law.
+    AB 24 would treat actions by AI models or agents as the developer's intentional acts in AG civil actions.
+    AB 11 would stop the sale of sensitive personal information, including to train AI models. SB 27 would
+    let CalOES pause AI development. This is advocacy to the legislature, with AI central to it.
+  sources:
+  - https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks
+  added: '2026-12-14'
+- id: nm-v-xai-grok-csam
+  title: New Mexico AG sues xAI, X, SpaceX and Elon Musk over Grok's creation of child sexual abuse material
+    and nonconsensual explicit images
+  announced: '2026-12-01'
+  kind: suit
+  category: deepfakes
+  states:
+  - NM
+  lead: NM
+  developers:
+  - xAI
+  - X Corp.
+  - X Payments LLC
+  - SpaceX
+  - Elon Musk
+  court: New Mexico First Judicial District Court, Santa Fe County
+  why: The NM Department of Justice sued under the Unfair Practices Act over the Grok AI model's outputs.
+    It says Grok generated CSAM and nonconsensual explicit images of real people, and that the companies
+    behind it failed to put meaningful safeguards in place. The AI system's outputs are the core of the
+    case.
+  sources:
+  - https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/
+  - https://nmdoj.gov/wp-content/uploads/2026-12-01-NM-Grok-Complaint-Filed.pdf
+  added: '2026-12-14'
 data_centers:
 - id: openai-project-camellia
   name: "OpenAI Project Camellia"
