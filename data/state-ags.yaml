@@ -1984,6 +1984,31 @@ actions:
   sources:
   - https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-legal-action-against-grok-for-failing-to-block-child-exploitation/
   added: '2026-11-30'
+- id: nm-xai-grok-suit
+  title: New Mexico AG sues xAI, X, SpaceX and Elon Musk over Grok's creation of child sexual abuse material
+    and nonconsensual explicit images
+  announced: '2026-12-01'
+  kind: suit
+  category: deepfakes
+  states:
+  - NM
+  lead: NM
+  developers:
+  - xAI
+  - X Corp.
+  - X Payments LLC
+  - SpaceX
+  - Elon Musk
+  court: New Mexico First Judicial District Court, Santa Fe County
+  docket_number: D-101-CV-2026-03299
+  why: The NM Department of Justice sued under the Unfair Practices Act over the Grok AI model's outputs.
+    It says Grok generated CSAM and nonconsensual explicit images of real people, and that the companies
+    behind it failed to put meaningful safeguards in place. The AI system's outputs are the core of the
+    case.
+  sources:
+  - https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/
+  - https://nmdoj.gov/wp-content/uploads/2026-12-01-NM-Grok-Complaint-Filed.pdf
+  added: '2026-12-07'
 data_centers:
 - id: openai-project-camellia
   name: "OpenAI Project Camellia"
