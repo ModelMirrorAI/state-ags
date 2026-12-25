@@ -1984,6 +1984,194 @@ actions:
   sources:
   - https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-legal-action-against-grok-for-failing-to-block-child-exploitation/
   added: '2026-11-30'
+- id: nm-xai-grok-suit
+  title: New Mexico AG sues xAI, X, SpaceX and Elon Musk over Grok's creation of child sexual abuse material
+    and nonconsensual explicit images
+  announced: '2026-12-01'
+  kind: suit
+  category: deepfakes
+  states:
+  - NM
+  lead: NM
+  developers:
+  - xAI
+  - X Corp.
+  - X Payments LLC
+  - SpaceX
+  - Elon Musk
+  court: New Mexico First Judicial District Court, Santa Fe County
+  docket_number: D-101-CV-2026-03299
+  why: The NM Department of Justice sued under the Unfair Practices Act over the Grok AI model's outputs.
+    It says Grok generated CSAM and nonconsensual explicit images of real people, and that the companies
+    behind it failed to put meaningful safeguards in place. The AI system's outputs are the core of the
+    case.
+  sources:
+  - https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/
+  - https://nmdoj.gov/wp-content/uploads/2026-12-01-NM-Grok-Complaint-Filed.pdf
+  added: '2026-12-07'
+- id: ca-ai-bills-package-advocacy
+  title: California AG sponsors a package of AI bills (AB 1, AB 24, AB 11, SB 27) on frontier models,
+    developer liability and AI training data
+  announced: '2026-12-07'
+  kind: advocacy
+  category: regulation
+  states:
+  - CA
+  lead: CA
+  why: The AG is sponsoring legislation to regulate AI. AB 1 would expand the SB 53 frontier-model law.
+    AB 24 would treat actions by AI models or agents as the developer's intentional acts in AG civil actions.
+    AB 11 would stop the sale of sensitive personal information, including to train AI models. SB 27 would
+    let CalOES pause AI development. This is advocacy to the legislature, with AI central to it.
+  sources:
+  - https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks
+  added: '2026-12-14'
+- id: multistate-character-ai-bankruptcy-sale-agreement
+  title: 48 AGs, led by Colorado, secure privacy and AI-safety terms from Smirks & Pangs, buyer of Character.AI's
+    assets in bankruptcy
+  announced: '2026-12-17'
+  kind: settlement
+  category: privacy
+  states:
+  - CO
+  - CA
+  - CT
+  - AK
+  - AR
+  - DE
+  - FL
+  - GA
+  - HI
+  - ID
+  - IL
+  - IN
+  - IA
+  - KS
+  - KY
+  - LA
+  - ME
+  - MD
+  - MA
+  - MI
+  - MN
+  - MS
+  - MO
+  - NE
+  - NV
+  - NH
+  - NJ
+  - NM
+  - NY
+  - NC
+  - ND
+  - OH
+  - OK
+  - OR
+  - PA
+  - RI
+  - SC
+  - SD
+  - TN
+  - TX
+  - UT
+  - VT
+  - VA
+  - WA
+  - WV
+  - WI
+  - WY
+  - DC
+  lead: CO
+  developers:
+  - Character Technologies (Character.AI)
+  - Smirks & Pangs
+  why: A negotiated agreement settles the AGs' objection to the bankruptcy sale of the AI chatbot platform
+    Character.AI. It bars transfer of minors' chats, requires opt-in consent for adult chat histories,
+    and imposes chatbot safety duties such as crisis protocols, AI disclosure and sycophancy testing.
+    This is a new outcome, separate from the October notice of interest and the November objection already
+    on the registry. Colorado's release says Colorado, California and Connecticut led the effort, so CO
+    is listed as lead, and it names the 48 offices listed here. Illinois and New York announced the same
+    agreement in their own releases, so it is recorded once. 'Settlement' is the closest kind for agreed
+    sale terms in a bankruptcy case, and that choice is uncertain.
+  sources:
+  - https://coag.gov/press-releases/weiser-secures-major-privacy-and-ai-safety-protections-in-character-ai-bankruptcy-sale/
+  - https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-major-privacy-and-ai-safety-protections
+  - https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers
+  added: '2026-12-21'
+- id: co-admt-chatbot-safety-rules-legislature-letter
+  title: Colorado AG files final ADMT Act and Chatbot Safety Act rules and asks the General Assembly to
+    review gaps in both laws
+  announced: '2026-12-11'
+  kind: advocacy
+  category: regulation
+  states:
+  - CO
+  lead: CO
+  why: The AG's cover letter accompanies the final rules implementing Colorado's AI laws, the ADMT Act
+    (SB 26-189) and the Chatbot Safety Act (HB 26-1263). It lists problems for the General Assembly to
+    consider, such as the laws not covering government entities or schools. This is advocacy on a state
+    AI law. It comes from the AG's rulemaking page rather than a press release, so confidence is lower.
+  sources:
+  - https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf
+  - https://coag.gov/ai/
+  added: '2026-12-21'
+- id: multistate-high-risk-ai-safety-suit
+  title: Rhode Island, Kentucky, New Mexico and New Hampshire AGs sue 10 AI developers in federal court
+    to stop unsafe training and release of high-risk AI and require independent safety oversight
+  announced: '2026-12-16'
+  kind: suit
+  category: consumer-protection
+  states:
+  - RI
+  - KY
+  - NM
+  - NH
+  lead: NM
+  developers:
+  - Alphabet
+  - Google
+  - Anthropic
+  - OpenAI
+  - Meta
+  - SpaceX (xAI)
+  - Alibaba
+  - DeepSeek
+  - Moonshot AI
+  - Z.ai
+  court: U.S. District Court for the District of Rhode Island
+  docket_number: 1:26-cv-00944
+  why: Four state AGs sued AI developers, claiming that building and releasing high-risk AI models is
+    an abnormally dangerous activity and a public nuisance, that the companies were negligent, and that
+    they violated COPPA. The AGs seek a halt to new high-risk models until independent verification, plus
+    court-appointed monitors, so AI development is the whole point of the suit. New Mexico's release
+    says its AG leads the suit, so NM is listed as lead. Rhode Island's release names no lead, though
+    the case is filed in the District of Rhode Island with Rhode Island as first-named plaintiff, so the
+    lead needs review. The docket number comes from the filed complaint New Mexico posted and the header
+    stamp on the preliminary-injunction motion Rhode Island posted. The category is a best fit, since
+    no category covers catastrophic AI safety and outside oversight of developers.
+  sources:
+  - https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/
+  - https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf
+  - https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
+  - https://riag.ri.gov/ai
+  - https://riag.ri.gov/media/9586/download
+  - https://riag.ri.gov/media/9591/download
+  added: '2026-12-21'
+- id: sd-generative-ai-deceptive-practices-bill-advocacy
+  title: South Dakota AG proposes a bill bringing generative AI into the Deceptive Trade Practices Act
+  announced: '2026-12-16'
+  kind: advocacy
+  category: regulation
+  states:
+  - SD
+  lead: SD
+  why: Jackley's 2027 legislative package includes a separate bill, "Prohibiting Deceptive Practices Utilizing
+    Artificial Intelligence." It would define generative AI in the state Deceptive Trade Practices Act
+    so the AG can go after AI fraud. This is advocacy to the legislature for a state AI law. The bill
+    is one of five in the package, and it targets people who use AI to deceive rather than AI developers,
+    so confidence is medium.
+  sources:
+  - https://atg.sd.gov/OurOffice/Media/pressreleasesdetail.aspx?id=3211
+  added: '2026-12-21'
 data_centers:
 - id: openai-project-camellia
   name: "OpenAI Project Camellia"
