@@ -2996,7 +2996,7 @@
       "why": "Probe of whether Character.AI (and other platforms used by minors) violate Texas children's privacy and safety laws."
     }
   ],
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "coalition": {
     "join_rankings": {
       "AK": [
@@ -33665,13 +33665,14 @@
         "stargate-saline-township"
       ],
       "holder": {
-        "name": "Dana Nessel",
+        "name": "Eli Savit",
         "party": "D",
         "sources": [
-          "https://www.michigan.gov/ag/team-listing-page/attorney-general-dana-nessel"
+          "https://www.michiganpublic.org/politics-government/2026-11-04/who-won-michigan-attorney-general-race",
+          "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-168-79.pdf"
         ],
-        "start": "2019-01-01",
-        "status": "serving"
+        "start": "2027-01-01",
+        "status": "successor"
       },
       "selection": "elected",
       "state": "MI",
@@ -33689,7 +33690,7 @@
         "start": "2027-01-01",
         "status": "successor"
       },
-      "transition_overdue": false,
+      "transition_overdue": true,
       "window_counts": {
         "advocacy": 3,
         "amicus": 2,
@@ -34641,13 +34642,14 @@
         "meta-el-paso"
       ],
       "holder": {
-        "name": "Ken Paxton",
-        "party": "R",
+        "name": "Nathan Johnson",
+        "party": "D",
         "sources": [
-          "https://www.texasattorneygeneral.gov/about-office"
+          "https://www.houstonpublicmedia.org/articles/news/2026/11/04/566148/democrat-nathan-johnson-triumphs-in-texas-ag-race-to-replace-paxton/",
+          "https://texas.public.law/statutes/tex._gov't_code_section_601.003"
         ],
-        "start": "2015-01-05",
-        "status": "serving"
+        "start": "2027-01-01",
+        "status": "successor"
       },
       "selection": "elected",
       "state": "TX",
@@ -34671,7 +34673,7 @@
         "start": "2027-01-01",
         "status": "successor"
       },
-      "transition_overdue": false,
+      "transition_overdue": true,
       "window_counts": {
         "advocacy": 1,
         "amicus": 0,
