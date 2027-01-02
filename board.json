@@ -2996,7 +2996,7 @@
       "why": "Probe of whether Character.AI (and other platforms used by minors) violate Texas children's privacy and safety laws."
     }
   ],
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "coalition": {
     "join_rankings": {
       "AK": [
@@ -33209,13 +33209,14 @@
       ],
       "data_center_ids": [],
       "holder": {
-        "name": "Brenna Bird",
-        "party": "R",
+        "name": "Nate Willems",
+        "party": "D",
         "sources": [
-          "https://www.iowaattorneygeneral.gov/newsroom/brenna-bird-formally-sworn-in-as-iowa-attorney-general"
+          "https://www.weareiowa.com/article/news/politics/elections/iowa-attorney-general-race-brenna-bird-nate-willems-results-updates/524-36fb8f22-ef82-4328-967d-070515ae0679",
+          "https://www.legis.iowa.gov/docs/code/2025/39.8.rtf"
         ],
-        "start": "2023-01-03",
-        "status": "serving"
+        "start": "2027-01-02",
+        "status": "successor"
       },
       "selection": "elected",
       "state": "IA",
@@ -33233,7 +33234,7 @@
         "start": "2027-01-02",
         "status": "successor"
       },
-      "transition_overdue": false,
+      "transition_overdue": true,
       "window_counts": {
         "advocacy": 1,
         "amicus": 0,
